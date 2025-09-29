@@ -1,0 +1,181 @@
+@import "tailwindcss";
+.myBackground{
+  width:100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* rosa */
+  /*background: rgb(205,0,118);
+  background: linear-gradient(137deg, rgba(205,0,118,1) 0%, rgba(85,35,185,1) 68%);  */
+  
+  /* moon purple */
+  /* background: #4e54c8;
+  background: -webkit-linear-gradient(to right, #8f94fb, #4e54c8);
+  background: linear-gradient(to right, #8f94fb, #4e54c8); */
+
+  /*slight ocean view*/
+  background: #a8c0ff;  
+  background: -webkit-linear-gradient(to right, #3f2b96, #a8c0ff); 
+  background: linear-gradient(to right, #3f2b96, #a8c0ff);
+}
+
+/* .main{
+  text-align: center;
+} */
+
+.whiteBox{
+  background-color: white;
+  padding: 20px; 
+  min-width: 400px;
+  height: 70%;
+  width: 30%;
+  /* border: 1px solid #333; */
+}
+
+.grisBox{
+  /* background-color: #a8c0ff; */
+  padding: 20px; 
+  min-width: 400px;
+  height: 70%;
+  width: 100%;
+  
+  /* border: 1px solid #333; */
+}
+
+.itemBox{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* width: 100%; */
+  height: 70px;
+}
+
+.itemBox_2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20%;
+  height: 75px;
+  padding: 50px;
+}
+
+.title{
+  font-size: 30px;
+  color: #333;
+  font-weight: 600;
+}
+
+.myButton{
+  background: rgb(60, 9, 150) !important;
+  /* width: 90%; */
+}
+
+.myAppBar{
+  color: #5213e2;  
+}
+
+.header {
+  grid-area: hd;
+}
+.footer {
+  grid-area: ft;
+}
+.content {
+  grid-area: main;
+}
+.sidebar {
+  grid-area: sd;
+}
+
+.myFormContainer{
+  width:100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.textDiv{
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  background: #0d0e0e;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.container{
+  display: block;
+  /* max-width: 900px; */
+  background: #fff;
+  /* width: 800px; */
+  width: 100%;
+  min-width: 350px;
+  /* padding: 25px 40px 10px 40px; */
+  padding: 20px; 
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.container .text{
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  background: #0d0e0e;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.container form{
+  padding: 30px 0 0 0;
+}
+.container form .form-row{
+  display: flex;
+  margin: 32px 0;
+}
+
+form .form-row .input-data{
+  width: 100%;
+  height: 40px;
+  margin: 0 20px;
+  position: relative;
+}
+
+.purpleButton{
+  background: rgb(60, 9, 150) !important;
+  /* margin-top: 80px;
+  margin-bottom: 20px;
+  padding: 40%; */
+  width: 25%;
+  height: 50px;
+}
+
+.TopBar{
+  display:flex;
+  padding: 10px;
+  /* background-color: rgb(1,1,75); */
+  color: white;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.FormBox{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  box-shadow: rgba(100,100,111,0.2) 0px 7px 29px 0px;
+}
+
+.FormArea{
+  width:20%;
+  padding:15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
